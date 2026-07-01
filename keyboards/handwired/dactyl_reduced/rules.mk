@@ -1,0 +1,2 @@
+SPLIT_KEYBOARD = yes
+TRI_LAYER_ENABLE = yes

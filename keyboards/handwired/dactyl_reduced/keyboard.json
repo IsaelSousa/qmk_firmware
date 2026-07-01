@@ -1,0 +1,121 @@
+{
+    "keyboard_name": "reduced_height_dactyl_split",
+    "manufacturer": "custom",
+    "url": "https://github.com/qmk/qmk_firmware",
+    "maintainer": "custom",
+    "processor": "atmega32u4",
+    "bootloader": "caterina",
+    "usb": {
+        "vid": "0xFEED",
+        "pid": "0x0001",
+        "device_version": "0.0.1"
+    },
+    "split": {
+        "enabled": true,
+        "soft_serial_pin": "D0"
+    },
+    "matrix_pins": {
+        "cols": ["D4", "C6", "D7", "E6", "B4", "B5"],
+        "rows": ["F6", "F7", "B1", "B3", "F5", "F4"]
+    },
+    "diode_direction": "COL2ROW",
+    "features": {
+        "bootmagic": true,
+        "command": false,
+        "console": false,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true
+    },
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                // LEFT - Row A1 (row 0): pinos 4-9 = cols 0-5
+                { "matrix": [0, 0], "x": 0,  "y": 0 },
+                { "matrix": [0, 1], "x": 1,  "y": 0 },
+                { "matrix": [0, 2], "x": 2,  "y": 0 },
+                { "matrix": [0, 3], "x": 3,  "y": 0 },
+                { "matrix": [0, 4], "x": 4,  "y": 0 },
+                { "matrix": [0, 5], "x": 5,  "y": 0 },
+
+                // LEFT - Row A0 (row 1): pinos 4-9 = cols 0-5
+                { "matrix": [1, 0], "x": 0,  "y": 1 },
+                { "matrix": [1, 1], "x": 1,  "y": 1 },
+                { "matrix": [1, 2], "x": 2,  "y": 1 },
+                { "matrix": [1, 3], "x": 3,  "y": 1 },
+                { "matrix": [1, 4], "x": 4,  "y": 1 },
+                { "matrix": [1, 5], "x": 5,  "y": 1 },
+
+                // LEFT - Row 15 (row 2): pinos 4-9 = cols 0-5
+                { "matrix": [2, 0], "x": 0,  "y": 2 },
+                { "matrix": [2, 1], "x": 1,  "y": 2 },
+                { "matrix": [2, 2], "x": 2,  "y": 2 },
+                { "matrix": [2, 3], "x": 3,  "y": 2 },
+                { "matrix": [2, 4], "x": 4,  "y": 2 },
+                { "matrix": [2, 5], "x": 5,  "y": 2 },
+
+                // LEFT - Row 14 (row 3): pinos 4-9 = cols 0-5
+                { "matrix": [3, 0], "x": 0,  "y": 3 },
+                { "matrix": [3, 1], "x": 1,  "y": 3 },
+                { "matrix": [3, 2], "x": 2,  "y": 3 },
+                { "matrix": [3, 3], "x": 3,  "y": 3 },
+                { "matrix": [3, 4], "x": 4,  "y": 3 },
+                { "matrix": [3, 5], "x": 5,  "y": 3 },
+
+                // LEFT - Row 16 (row 4): pinos 6-9 = cols 2-5 apenas
+                { "matrix": [4, 2], "x": 2,  "y": 4 },
+                { "matrix": [4, 3], "x": 3,  "y": 4 },
+                { "matrix": [4, 4], "x": 4,  "y": 4 },
+                { "matrix": [4, 5], "x": 5,  "y": 4 },
+
+                // LEFT - Thumb row 10 (row 5): pinos 6-8 = cols 2-4 apenas
+                { "matrix": [5, 2], "x": 2,  "y": 5 },
+                { "matrix": [5, 3], "x": 3,  "y": 5 },
+                { "matrix": [5, 4], "x": 4,  "y": 5 },
+
+                // RIGHT - Row A1 (row 6): pinos 4-9 = cols 0-5
+                { "matrix": [6, 0], "x": 7,  "y": 0 },
+                { "matrix": [6, 1], "x": 8,  "y": 0 },
+                { "matrix": [6, 2], "x": 9,  "y": 0 },
+                { "matrix": [6, 3], "x": 10, "y": 0 },
+                { "matrix": [6, 4], "x": 11, "y": 0 },
+                { "matrix": [6, 5], "x": 12, "y": 0 },
+
+                // RIGHT - Row A0 (row 7): pinos 4-9 = cols 0-5
+                { "matrix": [7, 0], "x": 7,  "y": 1 },
+                { "matrix": [7, 1], "x": 8,  "y": 1 },
+                { "matrix": [7, 2], "x": 9,  "y": 1 },
+                { "matrix": [7, 3], "x": 10, "y": 1 },
+                { "matrix": [7, 4], "x": 11, "y": 1 },
+                { "matrix": [7, 5], "x": 12, "y": 1 },
+
+                // RIGHT - Row 15 (row 8): pinos 4-9 = cols 0-5
+                { "matrix": [8, 0], "x": 7,  "y": 2 },
+                { "matrix": [8, 1], "x": 8,  "y": 2 },
+                { "matrix": [8, 2], "x": 9,  "y": 2 },
+                { "matrix": [8, 3], "x": 10, "y": 2 },
+                { "matrix": [8, 4], "x": 11, "y": 2 },
+                { "matrix": [8, 5], "x": 12, "y": 2 },
+
+                // RIGHT - Row 14 (row 9): pinos 4-9 = cols 0-5
+                { "matrix": [9, 0], "x": 7,  "y": 3 },
+                { "matrix": [9, 1], "x": 8,  "y": 3 },
+                { "matrix": [9, 2], "x": 9,  "y": 3 },
+                { "matrix": [9, 3], "x": 10, "y": 3 },
+                { "matrix": [9, 4], "x": 11, "y": 3 },
+                { "matrix": [9, 5], "x": 12, "y": 3 },
+
+                // RIGHT - Row 16 (row 10): pinos 4-7 = cols 0-3 apenas
+                { "matrix": [10, 0], "x": 7,  "y": 4 },
+                { "matrix": [10, 1], "x": 8,  "y": 4 },
+                { "matrix": [10, 2], "x": 9,  "y": 4 },
+                { "matrix": [10, 3], "x": 10, "y": 4 },
+
+                // RIGHT - Thumb row 10 (row 11): pinos 5-7 = cols 1-3 apenas
+                { "matrix": [11, 1], "x": 8,  "y": 5 },
+                { "matrix": [11, 2], "x": 9,  "y": 5 },
+                { "matrix": [11, 3], "x": 10, "y": 5 }
+            ]
+        }
+    }
+}
